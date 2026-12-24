@@ -37,7 +37,7 @@ an automated test and delivery pipeline.
 | **Dependencies** | 13 runtime packages with audit warnings          | 9 runtime packages, production audit clean, Dependabot                              |
 | **Product**      | No measurement                                   | Cookieless analytics and an A/B test on the hero                                    |
 
-v1 is preserved under the [`v1-iti`](../../tree/v1-iti) tag.
+v1 is preserved in the history: [browse the original code](../../tree/8f96e3c27e00637f8a9f74d2b7d0af5b05d093ac).
 
 ## How it is built
 
